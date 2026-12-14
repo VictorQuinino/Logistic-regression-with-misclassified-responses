@@ -1,0 +1,39 @@
+Table 5
+          parameter       method      estimate   OR            CI     p
+  beta0 (intercept)           SM 0.851 (0.207)                         
+  beta0 (intercept)          FLA 0.851 (0.215)                         
+ beta1 (Laboratory)           SM 1.580 (0.331) 4.86  (2.54; 9.30) 0.000
+ beta1 (Laboratory)   SM (unan.) 1.412 (0.486) 4.10 (1.58; 10.64) 0.004
+ beta1 (Laboratory)          FLA 1.738 (0.374) 5.69 (2.73; 11.84) 0.000
+     beta2 (Region)           SM 0.530 (0.289) 1.70  (0.96; 2.99) 0.067
+     beta2 (Region)   SM (unan.) 0.616 (0.441) 1.85  (0.78; 4.39) 0.163
+     beta2 (Region)          FLA 0.559 (0.310) 1.75  (0.95; 3.21) 0.071
+                 e1 SM (moments) 0.103 (0.009)                         
+                 e1          FLA 0.104 (0.008)                         
+                 e2 SM (moments) 0.154 (0.029)                         
+                 e2          FLA 0.152 (0.025)                         
+Sandwich standard errors of the SM (caption of Table 5): 0.205, 0.330, 0.288 
+
+Table S8
+ group                   SM                  FLA
+  L0R0 0.701 (0.610; 0.778) 0.701 (0.606; 0.781)
+  L0R1 0.799 (0.716; 0.862) 0.804 (0.715; 0.870)
+  L1R0 0.919 (0.861; 0.954) 0.930 (0.870; 0.964)
+  L1R1 0.951 (0.909; 0.974) 0.959 (0.915; 0.980)
+
+Unanimous lenses: 224; not unanimous: 176 (44%)
+SM, deviance of the model without interaction: 0.40 on 1 df (p = 0.53)
+SE of e1, e2: within-group 0.0087, 0.0286; overall covariance 0.0087, 0.0285 (Section S1)
+a1hat = 0.009, a2hat = 0.029
+SM/FLA estimate of the laboratory effect: 0.909
+Interval widths, SM/FLA (log OR): L 0.886, R 0.933
+Interval widths, unanimous/SM (log OR): L 1.467, R 1.526
+FLA log-likelihood at ML: -524.02; at published beta (Section S5): -524.15
+Pearson X2 = 10.1 (15 df); parametric bootstrap p = 0.83 (B = 1000, 1000 valid)
+Max. difference between estimated probabilities (SM vs FLA): 0.011 
+
+Asymptotic comparison for this design (n = 400), FLA estimates as true values
+  coef mse_ratio nstar cov_sandwich
+1   b0     0.918  8923        0.950
+2   b1     0.948   557        0.931
+3   b2     0.906  3063        0.948
